@@ -11,7 +11,7 @@ int main() {
 	while (new_a) {
 		a = new_a;
 		memcpy(a + size/2, a, size/2);
-		puts(a);
+		puts("AAA");
 		puts("\n\n");
 
 		size*=2;
